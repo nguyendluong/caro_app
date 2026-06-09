@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Caro Mobi",
+    "slug": "caro-mobi",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash-image.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0a0d14"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.ducluong.caromobi"
+    },
+    "android": {
+      "package": "com.ducluong.caromobi",
+      "adaptiveIcon": {
+        "backgroundColor": "#0a0d14",
+        "foregroundImage": "./assets/android-icon-foreground.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
